@@ -313,11 +313,10 @@ const COVER_IV = "97b60394abc2fbe1";
 
 // 默认线路：优先国内直连（无需科学上网），再尝试海外主站。
 // 线路会轮换；init 时也会从发布页自动发现新线路。
+// 2026-12 更新：旧域名 hdylxmbk.cc / dfyywnzli.cc 已全部失效，换为 iddprxiou.cc 专线。
 const DEFAULT_ORIGINS = [
-  "https://s89z0.hdylxmbk.cc",
-  "https://au2k.dfyywnzli.cc",
-  "https://a4wv9o.dfyywnzli.cc",
-  "https://jnw9wg.hdylxmbk.cc",
+  "https://hm75.iddprxiou.cc",
+  "https://zpgoh3.iddprxiou.cc",
   "https://huangguoai.com",
   "https://huangguoai.ai"
 ];
